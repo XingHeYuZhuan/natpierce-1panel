@@ -10,7 +10,7 @@ additionalProperties:
   crossVersionUpdate: true
   limit: 1
   website: https://www.natpierce.cn
-  github: https://github.com/XingHeYuZhuan/natpierce-extend
+  github: https://github.com/natpierce/natpierce-1panel
   document: https://www.natpierce.cn/pc/infolist/index.html
   architectures:
     - amd64
